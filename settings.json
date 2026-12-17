@@ -1,0 +1,87 @@
+{
+  "name": "DarkZyroxBot",
+  "bot-account": {
+    "username": "DarkZyroxBot",
+    "password": "",
+    "type": "offline"
+  },
+  "server": {
+    "ip": "ChocoMC2026.aternos.me",
+    "port": 22341,
+    "version": "1.20.1",
+    "try-creative": false
+  },
+  "position": {
+    "enabled": true,
+    "x": 0,
+    "y": 100,
+    "z": 0
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": true,
+      "password": "DarkZyroxback"
+    },
+    "anti-afk": {
+      "enabled": true,
+      "sneak": false
+    },
+    "chat-messages": {
+      "enabled": false,
+      "repeat": true,
+      "repeat-delay": 120,
+      "messages": [
+        "I'm a regular player",
+        "Subscribe to DarkZyroxYt!",
+        "Join DarkZyroxYT dc server https://discord.gg/8AHzsrMquH"
+      ]
+    },
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 5000,
+    "max-reconnect-delay": 60000
+  },
+  "movement": {
+    "enabled": true,
+    "circle-walk": {
+      "enabled": true,
+      "radius": 4,
+      "speed": 5000
+    },
+    "look-around": {
+      "enabled": true,
+      "interval": 7000
+    },
+    "random-jump": {
+      "enabled": true,
+      "interval": 8000
+    }
+  },
+  "modules": {
+    "avoidMobs": true,
+    "combat": true,
+    "beds": false,
+    "chat": true,
+    "console-commands": true
+  },
+  "combat": {
+    "attack-mobs": true,
+    "auto-eat": true
+  },
+  "beds": {
+    "pick-up-day": false,
+    "place-night": false
+  },
+  "discord": {
+    "enabled": false,
+    "webhookUrl": "",
+    "events": {
+      "connect": true,
+      "disconnect": true,
+      "chat": false
+    }
+  },
+  "chat": {
+    "respond": true
+  }
+}
